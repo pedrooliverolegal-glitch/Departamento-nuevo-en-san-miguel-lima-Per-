@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Departamento en San Miguel - Airbnb</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background: #f9f9f9;
+color: #333;
+}
+header {
+background-color: #fff;
+padding: 20px;
+text-align: center;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+header h1 {
+margin: 0;
+color: #ff5a5f;
+}
+.container {
+max-width: 900px;
+margin: 30px auto;
+background: #fff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+img {
+width: 100%;
+border-radius: 8px;
+margin-bottom: 15px;
+}
+.description {
+margin: 20px 0;
+line-height: 1.6;
+}
+.btn {
+display: inline-block;
+margin-top: 20px;
+padding: 15px 25px;
+background-color: #ff5a5f;
+color: white;
+text-decoration: none;
+border-radius: 8px;
+font-size: 18px;
+transition: background-color 0.3s ease;
+}
+.btn:hover {
+background-color: #e14f50;
+}
+</style>
+</head>
+<body>
+
+
+<header>
+<h1>Departamento Moderno en San Miguel</h1>
+</header>
+
+
+<div class="container">
+<img src="https://a0.muscache.com/im/pictures/miso/Hosting-1455974578369297193/original/43a15f7c-2a26-468a-bdfc-0475f41c65b3.jpeg" alt="Departamento San Miguel" />
+
+
+<div class="description">
+<p>Este moderno y acogedor departamento en San Miguel, Lima, ofrece un ambiente silencioso y cómodo para tus estadías. Ubicado en una zona tranquila y bien conectada, es ideal para familias, parejas o viajeros de negocios.</p>
+<p>El espacio cuenta con todas las comodidades esenciales: cocina equipada, sala moderna, conexión Wi-Fi y dormitorios confortables. Además, está cerca de supermercados, centros comerciales y la costa verde.</p>
+</div>
+
+
+<a class="btn" href="https://www.airbnb.mx/rooms/1455974578369297193?viralityEntryPoint=1&s=76" target="_blank">
+Ver en Airbnb / Reservar
+</a>
+</div>
+</html>
